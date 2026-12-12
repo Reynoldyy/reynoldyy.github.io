@@ -3,6 +3,49 @@
 
 @import "minimal-light";
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Global typography */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+                 'Helvetica Neue', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: #172b4d;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+/* Links */
+a {
+    color: #245b96;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #163d66;
+    text-decoration: underline;
+}
+
+/* Avatar */
 .image.avatar img {
     width: 100%;
     aspect-ratio: 1 / 1;
