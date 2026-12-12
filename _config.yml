@@ -22,8 +22,8 @@ favicon_dark: ./assets/img/favicon-dark.png
 
 # Appearance
 enable_footnote: false
-auto_dark_mode: true
-font: "Serif"
+auto_dark_mode: false
+font: "Inter"
 
 # Jekyll Theme
 remote_theme: yaoyao-liu/minimal-light
