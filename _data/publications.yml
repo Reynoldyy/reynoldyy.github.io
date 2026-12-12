@@ -14,7 +14,6 @@ main:
     authors: "Yuxuan Zhang, <strong>Yirui Yuan</strong>, Yiren Song, Jiaming Liu"
     conference_short: SIGGRAPH
     conference: "ACM SIGGRAPH <strong>(SIGGRAPH)</strong>, 2025."
-    pdf: https://arxiv.org/pdf/2403.07764
+    pdf: https://doi.org/10.1145/3721238.3730702
     code: https://github.com/Xiaojiu-z/Stable-Makeup
-    page: https://xiaojiu-z.github.io/Stable-Makeup.github.io/
     image: ./assets/img/stablemakeup.webp
