@@ -1,23 +1,43 @@
+
 ---
 layout: homepage
 ---
 
 ## About Me
 
-I am a Ph.D. student at ...
+I received my master's degree in Computer Science from ShanghaiTech University in 2026.
+
+My research interests lie in visual generation and multimodal intelligence. I am particularly interested in how visual generative models can move beyond content synthesis to support reasoning, prediction, and interaction.
+
+Previously, I was a founding team member and research engineer at Tiamat, a generative AI startup, where I worked on model experimentation and large-scale multimodal data infrastructure.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
-
-## News
-
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- Controllable Visual Generation
+- Multimodal Reasoning
+- World Models
+- Representation Learning
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/service.md %}
+## Experience
+
+**Tiamat — Generative AI Startup**  
+Founding Team Member & Research Engineer  
+Oct. 2021 – Oct. 2025
+
+- Early text-to-image model experimentation and product prototyping.
+- Large-scale multimodal data infrastructure.
+- Research and production infrastructure for generative models.
+
+## Teaching
+
+**ShanghaiTech University**
+
+- Literature and Film — Head Teaching Assistant
+- Introduction to Economics — Teaching Assistant
+- Introduction to Information Science and Technology — Teaching Assistant
+
+## Beyond Research
+
+Outside research, I enjoy playing soccer, hiking, literature, and film. I am also interested in soccer tactics, spatial positioning, and team dynamics.
