@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <title>{{ site.title }} | {{site.affiliation}}</title>
+    <title>{{ site.title }} | {{ site.affiliation }}</title>
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -14,6 +14,17 @@
     <link rel="canonical" href="{{ site.canonical }}"/>
     {% endif %}
 
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ site.title }} | {{ site.affiliation }}">
+    <meta property="og:description" content="{{ site.description }}">
+    {% if site.canonical %}
+    <meta property="og:url" content="{{ site.canonical }}">
+    {% endif %}
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ site.title }} | {{ site.affiliation }}">
+    <meta name="twitter:description" content="{{ site.description }}">
+
     <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
     <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
     <script src="./assets/js/favicon-switcher.js" defer></script>
@@ -23,7 +34,10 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    {% if site.font == "Sans Serif" %}
+    {% if site.font == "Inter" %}
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="./assets/css/font_inter.css">
+    {% elsif site.font == "Sans Serif" %}
     <link rel="stylesheet" href="./assets/css/font_sans_serif.css">
     {% else %}
     <link rel="stylesheet" href="./assets/css/font.css">
@@ -42,7 +56,7 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <div class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.title }}" /></div>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
@@ -53,67 +67,93 @@
         {% endif %}
         {% if site.affiliation %}
         {% if site.affiliation_link %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        <a href="{{ site.affiliation_link }}" target="_blank" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
         {% else %}
         <autocolor>{{ site.affiliation }}</autocolor>
         {% endif %}
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <email><a href="mailto:{{ site.email }}" title="Send email">{{ site.email }}</a></email>
         {% endif %}
 
-        <br>
-        <br>
         <div class="social-icons">
         {% if site.google_scholar %}
-        <a href="{{ site.google_scholar }}">
+        <a href="{{ site.google_scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
           <i class="ai ai-google-scholar"></i>
-        </a>  
-        {% endif %}
-
-        {% if site.cv_link %}
-        <a href="{{ site.cv_link }}">
-          <i class="ai ai-cv"></i>
         </a>
         {% endif %}
 
         {% if site.github_link %}
-        <a href="{{ site.github_link }}">
+        <a href="{{ site.github_link }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
 
+        {% if site.cv_link %}
+        <a href="{{ site.cv_link }}" target="_blank" rel="noopener" aria-label="Curriculum Vitae" title="Curriculum Vitae (PDF)">
+          <i class="ai ai-cv"></i>
+        </a>
+        {% endif %}
+
         {% if site.linkedin %}
-        <a href="{{ site.linkedin }}">
+        <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}
 
         {% if site.twitter %}
-        <a href="{{ site.twitter }}">
+        <a href="{{ site.twitter }}" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
           <i class="fab fa-x-twitter"></i>
         </a>
         {% endif %}
         </div>
-        <br>
 
       </header>
       <section>
 
       {{ content }}
 
-      <br>
-
-      {% if site.enable_footnote %}
-      <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+      {% if site.last_updated or site.enable_footnote %}
+      <footer class="site-footer">
+        {% if site.last_updated %}
+        <p class="last-updated">Last updated: {{ site.last_updated }}</p>
+        {% endif %}
+        {% if site.enable_footnote %}
+        <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+        {% endif %}
+      </footer>
       {% endif %}
 
       </section>
-      <footer>
-        
-      </footer>
     </div>
+    <script>
+      document.addEventListener('click', function (e) {
+        var toggle = e.target.closest('.bibtex-toggle');
+        if (toggle) {
+          e.preventDefault();
+          var targetId = toggle.getAttribute('data-target');
+          var box = document.getElementById(targetId);
+          if (box) {
+            var isOpen = box.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          }
+          return;
+        }
+        var copyBtn = e.target.closest('.bibtex-copy');
+        if (copyBtn) {
+          e.preventDefault();
+          var pre = copyBtn.parentElement.querySelector('pre');
+          if (pre && navigator.clipboard) {
+            navigator.clipboard.writeText(pre.textContent.trim()).then(function () {
+              var orig = copyBtn.textContent;
+              copyBtn.textContent = 'Copied!';
+              setTimeout(function () { copyBtn.textContent = orig; }, 1600);
+            });
+          }
+        }
+      });
+    </script>
     {% if site.google_analytics %}
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
     <script>

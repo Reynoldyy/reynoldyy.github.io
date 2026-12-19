@@ -4,13 +4,13 @@
 $dark-mode: true !default;
 
 // Light mode
-$color-text: #595959;
+$color-text: #374151;
 $color-heading: #043361;
-$color-strong: #222;
-$color-link: #39c;
-$color-link-hover: #069;
-$color-border: #e5e5e5;
-$color-muted: #444;
+$color-strong: #111827;
+$color-link: #1d6fa5;
+$color-link-hover: #043361;
+$color-border: #e5e7eb;
+$color-muted: #6b7280;
 
 // Dark mode
 $dark-bg: #20212b;
@@ -20,7 +20,7 @@ $dark-accent: rgb(62, 183, 240);
 
 // Breakpoints
 $tablet: "print, screen and (max-width: 960px)";
-$phone: "print, screen and (max-width: 480px)";
+$phone: "print, screen and (max-width: 600px)";
 
 // Wraps its content in a dark-mode media query (and drops it when $dark-mode is false).
 @mixin dark {

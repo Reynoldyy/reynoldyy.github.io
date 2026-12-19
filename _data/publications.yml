@@ -1,19 +1,43 @@
-
 main:
-  - title: "EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer"
-    authors: "Yuxuan Zhang*, <strong>Yirui Yuan*</strong>, Yiren Song, Haofan Wang, Jiaming Liu"
+  - id: easycontrol
+    title: "EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer"
+    title_link: https://easycontrolproj.github.io/
+    authors: "Yuxuan Zhang*, <strong>Yirui Yuan*</strong>, Yiren Song, Haofan Wang, <a href=\"https://jiamingliu.xyz/\" target=\"_blank\" rel=\"noopener\">Jiaming Liu</a>"
     conference_short: ICCV
     conference: "IEEE/CVF International Conference on Computer Vision <strong>(ICCV)</strong>, 2025."
+    tldr: "Unified conditioning framework for Diffusion Transformers with Condition Injection LoRA, Position-Aware Interpolation, and causal KV-cache for flexible-resolution, multi-condition generation."
+    page: https://easycontrolproj.github.io/
+    arxiv: https://arxiv.org/abs/2503.07027
     pdf: https://arxiv.org/pdf/2503.07027
     code: https://github.com/Xiaojiu-z/EasyControl
-    page: https://easycontrolproj.github.io/
+    stars: "1.7k+ Stars"
     notes: "* Equal contribution"
     image: ./assets/img/easycontrol.webp
+    bibtex: |
+      @inproceedings{zhang2025easycontrol,
+        title     = {EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer},
+        author    = {Zhang, Yuxuan and Yuan, Yirui and Song, Yiren and Wang, Haofan and Liu, Jiaming},
+        booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+        year      = {2025}
+      }
 
-  - title: "StableMakeup: When Real-World Makeup Transfer Meets Diffusion Model"
-    authors: "Yuxuan Zhang, <strong>Yirui Yuan</strong>, Yiren Song, Jiaming Liu"
+  - id: stablemakeup
+    title: "StableMakeup: When Real-World Makeup Transfer Meets Diffusion Model"
+    title_link: https://doi.org/10.1145/3721238.3730702
+    authors: "Yuxuan Zhang, <strong>Yirui Yuan</strong>, Yiren Song, <a href=\"https://jiamingliu.xyz/\" target=\"_blank\" rel=\"noopener\">Jiaming Liu</a>"
     conference_short: SIGGRAPH
-    conference: "ACM SIGGRAPH <strong>(SIGGRAPH)</strong>, 2025."
-    pdf: https://doi.org/10.1145/3721238.3730702
+    conference: "ACM <strong>SIGGRAPH</strong>, 2025."
+    tldr: "Diffusion-based real-world makeup transfer framework combining a detail-preserving makeup encoder, makeup cross-attention layers, and content-structure decoupling."
+    paper: https://doi.org/10.1145/3721238.3730702
+    arxiv: https://arxiv.org/abs/2403.07764v2
+    arxiv_label: "arXiv (v2)"
     code: https://github.com/Xiaojiu-z/Stable-Makeup
     image: ./assets/img/stablemakeup.webp
+    bibtex: |
+      @inproceedings{zhang2025stablemakeup,
+        title     = {Stable-Makeup: When Real-World Makeup Transfer Meets Diffusion Model},
+        author    = {Zhang, Yuxuan and Yuan, Yirui and Song, Yiren and Liu, Jiaming},
+        booktitle = {Proceedings of the ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques Conference Papers},
+        year      = {2025},
+        doi       = {10.1145/3721238.3730702}
+      }
