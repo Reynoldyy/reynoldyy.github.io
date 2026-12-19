@@ -343,8 +343,8 @@ papertitle {
 }
 
 header {
-  flex: 0 0 232px;
-  width: 232px;
+  flex: 0 0 244px;
+  width: 244px;
   position: sticky;
   top: 0;
   padding-top: 3.5em;
@@ -396,10 +396,10 @@ section {
     display: block;
 
     img {
-      width: 176px;
-      height: 176px;
+      width: 204px;
+      height: 204px;
       object-fit: cover;
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 0;
       display: block;
       margin: 0 auto 16px;
@@ -500,8 +500,8 @@ section {
   }
 
   .image.avatar img {
-    width: 148px;
-    height: 148px;
+    width: 168px;
+    height: 168px;
   }
 }
 
@@ -522,8 +522,8 @@ section {
   }
 
   .image.avatar img {
-    width: 132px;
-    height: 132px;
+    width: 152px;
+    height: 152px;
   }
 }
 

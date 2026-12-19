@@ -7,7 +7,7 @@
   }
 
   var links = Array.prototype.slice.call(
-    document.head.querySelectorAll('link[rel*="icon"]')
+    document.head.querySelectorAll('link[rel="icon"][media]')
   )
 
   if (links.length === 0) {
